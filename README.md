@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Abhinash 👋
 
-<!--
-**abhinashrasimsetti1/abhinashrasimsetti1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building AI-powered experiences for the modern web.
 
-Here are some ideas to get you started:
+## 🛠️ Tools & Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- React
+- Next.js
+- TypeScript
+- Tailwind CSS
+- OpenAI
+- Gemini
+- Google Cloud
+- Git
+
+## 🚀 Current Focus
+- Exploring AI Agents
+- Building RAG Applications
+- Learning modern frontend architecture
+- Creating AI-powered web applications
+
+## 📫 Reach Out
+- 📧 Email: [abhinashrasimsetti18@gmail.com](mailto:abhinashrasimsetti18@gmail.com)
+- 💼 LinkedIn: [abhinashrasimsetti](https://linkedin.com/in/abhinashrasimsetti)
