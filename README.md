@@ -1,24 +1,13 @@
 # Hi, I'm Abhinash 👋
 
-Building AI-powered experiences for the modern web.
+> Building AI-powered experiences for the modern web.
 
-## 🛠️ Tools & Technologies
+### Tech Stack
+`React` • `Next.js` • `TypeScript` • `Tailwind CSS` • `OpenAI` • `Gemini` • `Google Cloud` • `Git`
 
-- React
-- Next.js
-- TypeScript
-- Tailwind CSS
-- OpenAI
-- Gemini
-- Google Cloud
-- Git
+### Current Focus
+Building AI Agents, RAG Applications, and AI-powered web products while exploring modern frontend architecture.
 
-## 🚀 Current Focus
-- Exploring AI Agents
-- Building RAG Applications
-- Learning modern frontend architecture
-- Creating AI-powered web applications
-
-## 📫 Reach Out
-- 📧 Email: [abhinashrasimsetti18@gmail.com](mailto:abhinashrasimsetti18@gmail.com)
-- 💼 LinkedIn: [abhinashrasimsetti](https://linkedin.com/in/abhinashrasimsetti)
+### 📫 Reach Out
+📧 **Email:** abhinashrasimsetti18@gmail.com
+💼 **LinkedIn:** https://linkedin.com/in/abhinashrasimsetti
